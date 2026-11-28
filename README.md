@@ -1,12 +1,19 @@
 # Biospheres and Technospheres
 
-How do life, environment and technology reshape planetary dynamics? Which feedbacks produce regulation, and what evidence could support claims of planetary agency or organismal organization?
+How do organisms obtain energy from geological environments, and how do life and technology reshape planetary dynamics? Which feedbacks produce regulation, and what evidence could support claims of planetary agency or organismal organization?
 
 ## Planetary feedback and selection
 
 - **Gaia hypothesis** - Proposes that interactions between life and its planetary environment maintain conditions favorable to life. The proposed biosphere-level regulation is a hypothesis; coupled feedback alone does not establish it. [Lovelock and Margulis 1974](<https://doi.org/10.1111/j.2153-3490.1974.tb01946.x> "Atmospheric homeostasis by and for the biosphere: the gaia hypothesis; Tellus").
 - **Daisyworld** - Dark and light daisies alter temperature through albedo while temperature controls their growth. This model produces climate regulation over a range of solar inputs; it demonstrates a mechanism, not that Earth behaves identically. [Watson and Lovelock 1983](<https://doi.org/10.1111/j.1600-0889.1983.tb00031.x> "Biological homeostasis of the global environment: the parable of Daisyworld; Tellus B").
 - **Selection and planetary regulation** - Doolittle proposes selection through persistence of stabilizing processes. Hermida and Okasha challenge whether such persistence explains adaptation. The dispute concerns what selection must explain about planetary feedback. [Doolittle 2017](<https://doi.org/10.1016/j.jtbi.2017.02.015> "Darwinizing Gaia; J. Theor. Biol."), [Hermida and Okasha 2025](<https://doi.org/10.1098/rstb.2024.0099> "Function, chance and purpose in the biosphere: a critical examination of the Darwinized Gaia hypothesis; Phil. Trans. R. Soc. B").
+
+## Subsurface ecosystems
+
+These studies test whether reactions in rock and water can sustain microbial communities without ongoing inputs from surface photosynthesis.
+
+- **Deep fracture-water communities** - At 2.8 km depth, a sulfate-reducing bacterial lineage dominates fracture water. Isotopes and energy calculations support geological hydrogen and sulfate as resources without surface photosynthetic inputs; long-term turnover rates are inferred. [Lin et al. 2006](<https://scholars.lib.ntu.edu.tw/server/api/core/bitstreams/c7e30bdb-6ee5-45b1-9245-11ab57c5159b/content> "Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome; Science").
+- **Radiolytic energy** - Ionizing radiation splits water into hydrogen and oxidants. Sediments boost measured hydrogen yields up to 27-fold over pure water. Estimated production rates suggest this fuel dominates in marine sediment older than a few million years. [Sauvage et al. 2021](<https://www.nature.com/articles/s41467-021-21218-z> "The contribution of water radiolysis to marine sedimentary life; Nature Communications").
 
 ## Constructed ecosystems
 
@@ -29,3 +36,4 @@ How do life, environment and technology reshape planetary dynamics? Which feedba
 - [Recognizing life](https://hyperorganism.github.io/recognizing-life/) - Evidence of biological activity does not by itself establish an organism at planetary scale.
 - [Systems Aesthetics](https://hyperorganism.github.io/systems-aesthetics/)
 - [Engineered Food](https://hyperorganism.github.io/engineered-food/) - Compare the land and energy requirements of reconstructed food-production pathways.
+- [Subsurface microbial maintenance](https://hyperorganism.github.io/viability/#maintenance-and-regulation) - Nutrient-addition experiments test which buried communities retain the capacity to grow.
