@@ -32,7 +32,7 @@ These studies test whether reactions in rock and water can sustain microbial com
 ## Related topics
 
 - [Hyperorganism](https://hyperorganism.github.io/)
-- [Ecological organization and individuality](https://hyperorganism.github.io/collective-life/) - Coordinated effects, community persistence and a reproducing collective are separate possibilities.
+- [Microbial interactions and nutrient transfer](https://hyperorganism.github.io/collective-life/#ecological-organization) - Experiments trace nutrient exchange and test how microbial partners alter mortality.
 - [Recognizing life](https://hyperorganism.github.io/recognizing-life/) - Evidence of biological activity does not by itself establish an organism at planetary scale.
 - [Systems Aesthetics](https://hyperorganism.github.io/systems-aesthetics/)
 - [Engineered Food](https://hyperorganism.github.io/engineered-food/) - Compare the land and energy requirements of reconstructed food-production pathways.
